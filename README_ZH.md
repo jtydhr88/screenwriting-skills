@@ -10,6 +10,8 @@
 
 ## 安装
 
+也可以先不装插件，直接在浏览器里试跑：[在线运行编剧技能集](https://socialistic.ai/zh/skill/screenwriting-skills-2f09c6?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)。
+
 ### Claude Code
 
 #### 插件市场（推荐）
