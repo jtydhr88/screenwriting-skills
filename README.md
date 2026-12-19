@@ -10,6 +10,8 @@ The skill files follow the open [agentskills.io](https://agentskills.io) standar
 
 ## Install
 
+To try the workflow in a browser with no local setup, [run Screenwriting Skills online](https://socialistic.ai/en/skill/screenwriting-skills-2f09c6?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink).
+
 ### Claude Code
 
 #### Plugin marketplace (recommended)
