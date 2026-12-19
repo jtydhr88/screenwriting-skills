@@ -10,6 +10,8 @@
 
 ## 설치
 
+로컬 설치 없이 브라우저에서 바로 시험해 보려면 [Screenwriting Skills 온라인으로 실행하기](https://socialistic.ai/ko/skill/screenwriting-skills-2f09c6?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)를 이용할 수 있습니다.
+
 ### Claude Code
 
 #### 플러그인 마켓플레이스(권장)
