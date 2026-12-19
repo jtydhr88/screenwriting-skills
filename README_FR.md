@@ -10,6 +10,8 @@ Les fichiers des skills suivent la norme ouverte [agentskills.io](https://agents
 
 ## Installation
 
+Pour tester l'ensemble directement dans un navigateur sans installation locale, vous pouvez [exécuter Screenwriting Skills en ligne](https://socialistic.ai/fr/skill/screenwriting-skills-2f09c6?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink).
+
 ### Claude Code
 
 #### Place de marché de plugins (recommandé)
