@@ -10,6 +10,8 @@
 
 ## インストール
 
+ローカルにプラグインを入れずにブラウザで試す場合は、[Screenwriting Skills をオンラインで実行](https://socialistic.ai/ja/skill/screenwriting-skills-2f09c6?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)してください。
+
 ### Claude Code
 
 #### プラグインマーケットプレイス（推奨）
